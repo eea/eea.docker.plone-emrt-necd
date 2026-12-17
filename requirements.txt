@@ -1,0 +1,6 @@
+emrt.necd.content
+emrt.necd.theme
+collective.deletepermission
+# Fork without <includeDependencies> in configure.zcml: z3c.autoinclude is not
+# part of Plone 6.2. Pinned to a commit so rebuilds install the same code.
+plone.formwidget.multifile @ git+https://github.com/david-batranu/plone.formwidget.multifile.git@c751efe50158ef22a2a12dedffe2fc9fb269786a

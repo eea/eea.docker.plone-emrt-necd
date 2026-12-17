@@ -4,11 +4,12 @@
 
 ## Installation and usage
 
-This image now extends [`plone/plone-backend`](https://6.docs.plone.org/install/containers/images/backend.html#extending-from-this-image) and installs during image build:
+This image extends [`plone/plone-backend`](https://6.docs.plone.org/install/containers/images/backend.html#extending-from-this-image) (version set by `PLONE_VERSION` in the `Dockerfile`) and installs during the build:
 
-- `emrt.necd.content==3.0.4`
-- `emrt.necd.theme==3.0.0`
-- `collective.deletepermission==2.0.0a3`
-- `plone.formwidget.multifile` from https://github.com/david-batranu/plone.formwidget.multifile, installed in editable mode.
+- the packages in `requirements.txt`, at the versions pinned in `constraints.txt`:
+  `emrt.necd.content`, `emrt.necd.theme` and `collective.deletepermission`;
+- `plone.formwidget.multifile` from the fork at https://github.com/david-batranu/plone.formwidget.multifile, pinned to a commit in `requirements.txt`.
+
+Each build also applies Debian security updates.
 
 See [EMRT NECD Orchestration](https://github.com/eea/eea.docker.www-emrt-necd) for deployment usage.
