@@ -1,4 +1,4 @@
 # Plone core constraints are already provided by the plone/plone-backend base image.
-emrt.necd.content==3.1.3
+emrt.necd.content==3.1.4
 emrt.necd.theme==3.0.2
 collective.deletepermission==2.0.0a3
